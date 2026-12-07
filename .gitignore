@@ -1,7 +1,7 @@
 node_modules
 dist
 
-# promo videos are large (40-60 MB each): only the finished trailer is tracked
+# promo videos are large (40-60 MB each): only the finished trailer is tracked,
+# and it lives in public/trailer/ so that it is published together with the game
 promo/*.mp4
 promo/*.webm
-!promo/final-version-trailer.mp4
