@@ -1,0 +1,20 @@
+FINAL VERSION - trailer voice-over
+
+Files
+  final-version-trailer-vo.mp4        narration from Downloads\Game-recording.mp3 (the recorded voice)
+  final-version-trailer-vo-tts.mp4    earlier version, narrated by a Windows text-to-speech voice
+  final-version-trailer.mp4           no narration
+
+What the recording says (transcribed automatically, so a few words may be slightly off), and where it sits in the trailer:
+
+00:00.3   "Sit down with friends in this classic couch co-op boss fighting game. Venture alone if you dare."   (title card)
+00:10.0   "Face off against bosses inspired by Dante's Divine Comedy. Seven deadly sins."                    (Lust)
+00:21.0   "Each with its own song, its own shots, and its own deadly trick."                                   (Greed)
+00:29.4   "Lust, gluttony, greed, sloth, wrath, envy and pride. Do you have what it takes to face off
+           against all the sins?"                                                                            (Sloth, Wrath, Envy)
+00:47.4   "After every fight, the boss learns how you played and patches your exploits."                      (Pride, patch notes)
+00:55.2   "But here's the twist: a third player can take control of the boss."                                (play as the boss)
+01:02.0   "Survive them all and face the Final Version. Every sin. One boss."                                 (the Final Version)
+01:32.0   "One keyboard. Up to three players."                                                                (end card)
+
+Mix: the game audio dips about 10-14 dB while the voice speaks and returns between lines.

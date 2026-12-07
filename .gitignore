@@ -1,0 +1,6 @@
+node_modules
+dist
+
+# trailer videos are large (40-60 MB each): share them via a GitHub Release or YouTube instead
+promo/*.mp4
+promo/*.webm
